@@ -13,8 +13,5 @@ while True:
 print("Welcome to the random number guessing game! Please choose a difficulty:")
 print("Easy \n Medium \n Hard")
 
-<<<<<<< Updated upstream
-=======
 print("hello world")
 print("Hi")
->>>>>>> Stashed changes
